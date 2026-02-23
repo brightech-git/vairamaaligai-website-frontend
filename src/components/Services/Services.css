@@ -1,0 +1,80 @@
+/* Services Section */
+.services-section {
+  padding: 50px 0;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.services-section h2 {
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  color: black;
+}
+
+/* Services Container */
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+}
+
+/* Service Item */
+.service-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.service-item.flip-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Service Icon */
+.service-icon {
+  display: inline-block;
+  /* Ensure it's treated as inline */
+  width: 110px !important;
+  /* Ensure the icon's width is 150px */
+  height: 150px !important;
+  /* Ensure the icon's height is 150px */
+  color: rgb(235, 13, 13) !important;
+  /* Icon color */
+  margin-bottom: 20px;
+  /* Space between icon and text */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Hover Effect on Icon */
+.service-icon:hover {
+  transform: scale(1.15);
+  /* Slightly enlarge icon on hover */
+  color: #ff5722;
+  /* Darker shade on hover */
+}
+
+/* Title */
+.service-item h3 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Description */
+.service-item p {
+  font-size: 1em;
+  color: #777;
+  line-height: 1.5;
+}
+
+/* Hover Effect */
+.service-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}

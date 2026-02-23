@@ -1,0 +1,108 @@
+/* Fix extra space above the slider */
+#myCarousel {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100%;
+  height: 85vh;
+  max-width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Remove unwanted body margins */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Ensure the carousel items take full height */
+.carousel-inner {
+  width: 100%;
+  height: 100%;
+}
+
+/* Ensure each slide takes full height */
+.carousel-item {
+  width: 100%;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Fix image display */
+.slide-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom;
+  transition: transform 0.5s ease-in-out, opacity 0.5s;
+}
+
+/* Smooth Image Hover Effect */
+.slide-image:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+/* Responsive Fix for Smaller Screens */
+@media (max-width: 2000px) {
+
+  #myCarousel,
+  .carousel-item {
+    height: 90vh !important;
+    /* Adjust height for small screens */
+  }
+
+}
+/* Responsive Fix for Smaller Screens */
+@media (max-width: 1629px) {
+
+  #myCarousel,
+  .carousel-item {
+    height: 90vh !important;
+    /* Adjust height for small screens */
+  }
+
+}
+/* Responsive Fix for Smaller Screens */
+@media (max-width: 938px) {
+
+  #myCarousel,
+  .carousel-item {
+    height: 60vh !important;
+    /* Adjust height for small screens */
+  }
+
+  .slide-image {
+    object-fit: cover;
+  }
+}
+/* Responsive Fix for Smaller Screens */
+@media (max-width: 768px) {
+
+  #myCarousel,
+  .carousel-item {
+    height: 50vh !important;
+    /* Adjust height for small screens */
+  }
+
+  .slide-image {
+    object-fit: cover;
+  }
+}
+/* Responsive Fix for Smaller Screens */
+@media (max-width: 568px) {
+
+  #myCarousel,
+  .carousel-item {
+    height: 40vh !important;
+    /* Adjust height for small screens */
+  }
+
+  .slide-image {
+    object-fit: cover;
+  }
+}

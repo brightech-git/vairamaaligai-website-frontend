@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&display=swap');
+
+
+html {
+  font-size: calc(15px + 0.390625vw);
+}
+
+body {
+  font-family: 'Oswald',sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  margin:0;
+  padding:0;
+  display: flex;
+  flex-direction: column;
+  min-height: 50vh;
+  background: radial-gradient(#ffffff, rgb(255, 255, 255));
+  /* Black to Dodger Blue */
+
+}
+
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+:root {
+  /* --primary-text-color: #ecf44c; */
+  --primary-text-color: hwb(0 100% 0% / 0.993);
+  --primary-theme-color: rgb(236, 202, 8);
+  --secondary-theme-color: #000000;
+
+}
+
+::selection {
+  background-color: var(--primary-theme-color);
+}
+

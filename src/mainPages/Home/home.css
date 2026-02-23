@@ -1,0 +1,704 @@
+h4 {
+  font-size: small;
+  font-family: abel;
+  color: #575757;
+
+}
+
+.home {
+  padding: 0 0.3em;
+  display: flexbox;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  text-align: center;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 90vh;
+
+}
+
+.home p {
+  font-family: abel;
+  width: 100%;
+  font-size: 1rem;
+  text-align: left;
+  padding-left: 25%;
+
+
+}
+
+.home h3 {
+  padding-left: 25%;
+  padding-top: 10%;
+  color: #000;
+
+}
+
+
+.home button:hover {
+  background: gradient(rgb(131, 131, 131));
+}
+
+.home button:focus {
+  background: gradient(rgb(131, 131, 131));
+}
+
+.trending {
+  min-width: 100%;
+  margin-top: 50px;
+}
+
+.trending p {
+  font-size: 0.8rem;
+  font-family: abel, sans-serif;
+  margin-bottom: 0;
+
+}
+
+.trending>h3 {
+  margin-top: 0;
+  display: inline-block;
+  border-bottom: 1px solid;
+  color: #000;
+  font-size: x-large;
+}
+
+.mainbutton {
+  display: flex;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+
+
+/* Styling for the image grid */
+.ShopByCategory .image-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  /* 5 images per row */
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.ShopByCategory .image-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.ShopByCategory .category-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+.ShopByCategory .image-box:hover .category-image {
+  transform: scale(1.05);
+  /* Image zoom effect on hover */
+}
+
+/* Overlay for each image */
+.ShopByCategory .image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  background: rgba(0, 0, 0, 0.4);
+  /* Semi-transparent background */
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.ShopByCategory .image-box:hover .image-overlay {
+  visibility: visible;
+  opacity: 1;
+}
+
+.ShopByCategory .on-offer {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: red;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.ShopByCategory .cart-icon {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+
+.ShopByCategory .cart-icon-img {
+  width: 30px;
+  height: 30px;
+}
+
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.showOff {
+  display: flex;
+  flex-direction: column;
+}
+
+.showOff p {
+  font-family: abel;
+}
+
+.bigImage {
+  height: 600px;
+  width: 100%;
+  height: 50%;
+}
+
+.smallImage {
+  width: 100%;
+}
+
+.middleImage {
+  width: 50%;
+  padding: 10px;
+}
+
+.whyUs p {
+  font-family: abel;
+}
+
+.whyUsDescription div img {
+  width: 20%;
+}
+
+@media (max-width: 768px) {
+
+  .bigImage {
+    width: 100px;
+  }
+
+  .smallImage {
+    width: 200px;
+    height: 250px;
+  }
+}
+
+@media (min-width: 768px) {
+  .home {
+    height: 80vh;
+    font-size: 2rem;
+    padding-right: 2.5rem;
+    align-items: flex-end;
+    text-align: left;
+  }
+
+  .home button {
+    font-size: 1rem;
+  }
+
+  .home h4 {
+    font-size: smaller;
+    margin-bottom: 0px;
+  }
+
+  .home p {
+    max-width: 50%;
+  }
+
+  .home h3 {
+    margin: 0;
+  }
+
+ 
+  .productsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    /* Responsive columns */
+    gap: 15px;
+    /* Slightly reduced gap */
+    padding: 10px;
+    width: 90%;
+    /* Slightly smaller width */
+    max-width: 800px;
+    /* Reduced max-width for a smaller container */
+    margin: 20px auto;
+    /* Centered with some vertical spacing */
+    max-height: 600px;
+  }
+
+  .showOff {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-around;
+  }
+
+  .showOff .textContent {
+    width: 50%;
+    padding-left: 150px;
+    z-index: 3;
+  }
+
+  .mainbutton button {
+    font-size: smaller;
+  }
+
+  .categoryBox {
+    display: flex;
+    flex-wrap: nowrap;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin-bottom: 140px;
+  }
+
+  .textContent h3 {
+    margin-top: 0;
+    font-size: 2rem;
+  }
+
+  .imageContent {
+    /* background-color: red; */
+    display: flex;
+    flex-direction: row-reverse;
+  }
+
+  .bigImage {
+    height: 400px;
+    width: 100%;
+  }
+
+  .smallImage {
+    margin-left: -20px;
+    margin-top: 50%;
+    right: -30px;
+    height: 200px;
+    z-index: 1;
+    position: relative;
+  }
+
+  .middleImage {
+    width: 20%;
+    padding: 10px;
+    border-radius: 1%;
+  }
+
+  .whyusContent {
+    display: flex;
+    gap: 3rem;
+    /* background-color: greenyellow; */
+    padding-right: 60 px;
+
+  }
+
+  .whyUsDescription {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* background-color: red; */
+    align-items: center;
+    gap: 10px;
+  }
+
+  .whyUsDescription div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* padding: 5px; */
+    /* background-color: blue; */
+    height: 250px;
+    width: 500px;
+  }
+
+  .whyUsDescription p {
+    text-align: left;
+  }
+
+  .whyUsDescription div img {
+    height: 50px;
+    width: 50px;
+  }
+}
+
+
+
+/* Base styles */
+.whyUs {
+  padding: 2rem 1rem;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.whyUs p {
+  font-family: 'Abel', sans-serif;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.whyUs h3 {
+  font-size: smaller;
+  margin-bottom: 2rem;
+}
+
+.whyusContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.middleImage {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.whyUsDescription {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  width: 100%;
+}
+
+.whyUsDescription div {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.whyUsDescription div img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 1rem;
+}
+
+.whyUsDescription h5 {
+  font-size: smaller;
+  margin: 0.5rem 0;
+}
+
+.whyUsDescription p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Tablet and Desktop styles */
+@media (min-width: 768px) {
+  .whyUs {
+    padding: 4rem 2rem;
+  }
+
+  .whyusContent {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+ /* .middleImage {
+    width: 25%;
+    max-width: none;
+    margin: 0;
+  }*/
+
+  .whyUsDescription {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    width: 70%;
+  }
+
+  .whyUsDescription div {
+    align-items: flex-start;
+    text-align: left;
+    height: auto;
+    width: auto;
+  }
+}
+
+/* Large Desktop styles */
+@media (min-width: 1024px) {
+  .whyUs {
+    padding: 5rem 2rem;
+  }
+
+  .whyUs h3 {
+    font-size: smaller;
+  }
+
+  .whyUsDescription {
+    gap: 3rem;
+  }
+
+  .whyUsDescription div {
+    padding: 1.5rem;
+  }
+
+  .whyUsDescription div img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* Animation support */
+[data-aos] {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+
+}
+
+[data-aos].aos-animate {
+  opacity: 1;
+  color: #000;
+}
+.middleImage {
+  width: 100%;
+  max-width: 600px;
+  /* Sets a reasonable maximum width */
+  height: auto;
+  /* Maintain aspect ratio */
+  margin: 0 auto;
+  /* Centers the image */
+  display: block;
+  /* Ensure it's treated as a block element */
+  border-radius: 10px;
+  /* Rounded corners for a modern look */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  /* Adds a subtle shadow for depth */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  /* Smooth transition on hover */
+}
+
+/* Hover effect */
+.middleImage:hover {
+  transform: scale(1.05);
+  /* Slight zoom-in effect */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  /* Darker shadow on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .middleImage {
+    width: 80%;
+    /* Larger on smaller screens */
+    max-width: none;
+    /* Remove the max-width restriction */
+  }
+}
+
+@media (min-width: 1024px) {
+  .middleImage {
+    width: 38%;
+    /* For larger screens, the image will stay at 25% of the width */
+  }
+}
+
+.trending {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Heading Style */
+.trending h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+/* Paragraph Style */
+.trending p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.6;
+  margin-top: 10px;
+  text-align: center;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+/* Image Gallery */
+.imageGallery {
+  text-align: center;
+  padding: 20px 0;
+  overflow: hidden;
+}
+
+.imageWrapper {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  /* Hide scrollbar */
+  -ms-overflow-style: none;
+  white-space: nowrap;
+}
+
+.imageWrapper::-webkit-scrollbar {
+  display: none;
+  /* Hide scrollbar on Webkit */
+}
+
+.imageColumn {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 15px;
+}
+
+/* Image Styling */
+.galleryImage {
+  width: 250px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  flex-shrink: 0;
+}
+
+/* Hover Effect */
+.galleryImage:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+/* Scoped CSS for the image slider */
+.image-slider {
+  position: relative;
+  width: 100%;
+  /* Make the slider take full width */
+  height: 70vh;
+  /* Reduced height to allow more space for the content below */
+  /* Adjust the height to 70% of the viewport */
+  margin: 0 auto;
+  top: 0vh;
+  /* Adjusted to 0, so it stays at the top */
+  /* Adjust the position to stay at the top */
+}
+
+.image-slider {
+  height: auto;
+  min-height: 300px;
+  /* Adjust as needed */
+  margin: 0;
+  padding: 0;
+  top:0;
+}
+
+.image-slider .slider-container {
+  display: flex;
+  justify-content: center;
+  /* Center the slider items horizontally */
+  align-items: center;
+  /* Center the slider items vertically */
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.image-slider .slider-item {
+  width: 50%;
+  /* Each image will take up half the screen width */
+  height: 100%;
+  /* Each image will take up full screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-slider .slider-image {
+  width: 100%;
+  height: 60%;
+  /* Allow the image to fill the container height */
+  object-fit: cover;
+  /* Ensures the image maintains aspect ratio and fills the container */
+}
+
+.image-slider button.prev,
+.image-slider button.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1;
+  /* Ensure buttons are on top of the images */
+}
+
+.image-slider button.prev {
+  left: 10px;
+}
+
+.image-slider button.next {
+  right: 10px;
+}
+@media (max-width: 768px) {
+
+  .image-slider button.prev,
+  .image-slider button.next {
+    font-size: 14px;
+    /* Reduce button size */
+    padding: 5px;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .image-slider button.prev {
+    left: 2%;
+  }
+
+  .image-slider button.next {
+    right: 2%;
+  }
+}
+.image-slider {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-slider .slider-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+

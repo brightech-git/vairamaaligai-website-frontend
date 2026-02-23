@@ -1,0 +1,248 @@
+/* General Container */
+.about-container {
+  width: 100%;
+  max-width: 1500px;
+  /* Increased max width for a wider layout */
+  margin: auto;
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Fix Unwanted Top Space */
+.about-container,
+.about-section:first-child {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+/* About Sections */
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  padding: 70px 0;
+  /* Increased padding */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Image Styling - Bigger Size */
+.about-image {
+  width: 65%;
+  /* Increased width for larger images */
+  max-width: 850px;
+  /* Significantly increased max size */
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease-in-out;
+}
+
+.about-image:hover {
+  transform: scale(1.1);
+}
+
+/* Text Styling */
+.about-text {
+  width: 55%;
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.98);
+  border-left: 8px solid gold;
+  border-radius: 18px;
+  box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.2);
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Title & Description */
+.about-title {
+  font-size: 2.6rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.about-subtitle {
+  font-size: 1.5rem;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.about-description {
+  font-size: 1.3rem;
+  line-height: 1.9;
+}
+
+/* Responsive Design */
+@media (max-width: 1300px) {
+  .about-section {
+    gap: 60px;
+  }
+
+  .about-image {
+    width: 70%;
+    max-width: 750px;
+  }
+
+  .about-text {
+    width: 60%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .about-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 50px;
+    padding: 50px 0;
+  }
+
+  .about-image {
+    width: 85%;
+    max-width: 700px;
+  }
+
+  .about-text {
+    width: 90%;
+    padding: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 40px 0;
+  }
+
+  .about-image {
+    width: 95%;
+    max-width: 650px;
+  }
+
+  .about-text {
+    width: 95%;
+    padding: 28px;
+  }
+}
+
+.about-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  /* Remove excessive top padding */
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 40px 0;
+  /* Reduce padding to avoid extra space */
+  position: relative;
+  overflow: hidden;
+}
+
+.about-section:first-child {
+  padding-top: 0;
+  /* Remove top padding for the first section */
+}
+
+.about-image {
+  width: 40%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.about-text {
+  width: 50%;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border-left: 5px solid gold;
+  border-radius: 10px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Fix for Mobile */
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+    /* Reduce space for smaller screens */
+  }
+
+  .about-image {
+    width: 80%;
+  }
+
+  .about-text {
+    width: 90%;
+  }
+}
+
+.about-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  /* Remove excessive top padding */
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 40px 0;
+  /* Reduce padding to avoid extra space */
+  position: relative;
+  overflow: hidden;
+}
+
+.about-section:first-child {
+  padding-top: 0;
+  /* Remove top padding for the first section */
+}
+
+.about-image {
+  width: 40%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.about-text {
+  width: 50%;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border-left: 5px solid gold;
+  border-radius: 10px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+  color: black;
+}
+
+/* Responsive Fix for Mobile */
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+    /* Reduce space for smaller screens */
+  }
+
+  .about-image {
+    width: 80%;
+  }
+
+  .about-text {
+    width: 90%;
+  }
+}

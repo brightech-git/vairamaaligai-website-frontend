@@ -1,0 +1,204 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+}
+
+.add-product-section {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.add-product-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.add-product-section input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.add-product-section input[type="file"] {
+  border: none;
+}
+
+.add-product-section button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.add-product-section button:hover {
+  background-color: #0056b3;
+}
+
+.progress-container {
+  width: 100%;
+  background-color: #f3f3f3;
+  border-radius: 5px;
+  margin: 10px 0;
+  height: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: #4caf50;
+  width: 0;
+  transition: width 0.3s;
+}
+
+.success-message,
+.error-message {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.success-message {
+  color: green;
+}
+
+.error-message {
+  color: red;
+}
+
+.image-name {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.uploading-message {
+  color: #007bff;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+  .add-product-section {
+    padding: 15px;
+    width: 100%;
+  }
+
+  .add-product-section h3 {
+    font-size: 16px;
+  }
+
+  .add-product-section input,
+  .add-product-section button {
+    font-size: 14px;
+  }
+
+  .add-product-section button {
+    padding: 12px;
+  }
+
+  .progress-container {
+    height: 8px;
+  }
+
+  .progress-bar {
+    height: 100%;
+    background-color: #ff9800;
+    width: 0;
+    transition: width 0.3s;
+  }
+}
+/* Ensure icons move to the right on smaller screens */
+@media screen and (max-width: 768px) {
+  .actionsbuttons {
+    justify-content: flex-end;
+    /* Moves icons to the right */
+  }
+}
+
+/* Tablet/Small Screens */
+@media screen and (max-width: 600px) {
+  .add-product-section {
+    padding: 12px;
+  }
+
+  .add-product-section h3 {
+    font-size: 15px;
+  }
+
+  .add-product-section input,
+  .add-product-section button {
+    font-size: 12px;
+  }
+
+  .progress-container {
+    height: 6px;
+  }
+
+  .progress-bar {
+    background-color: #4caf50;
+    height: 100%;
+    width: 0;
+  }
+}
+
+.actionsbuttons {
+  display: flex;
+  justify-content: start;
+
+  margin-bottom: 10px;
+}
+
+.action-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.action-button:hover {
+  background-color: #0056b3;
+}
+
+.view-icon {
+  font-size: 16px;
+}
+.actionsbuttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Icons Default: Left-Aligned */
+@media screen and (min-width: 769px) {
+  .actionsbuttons {
+    justify-content: flex-start;
+  }
+}
+
+/* Icons Move to Right on Small Screens */
+@media screen and (max-width: 768px) {
+  .actionsbuttons {
+    justify-content: flex-end;
+  }
+}

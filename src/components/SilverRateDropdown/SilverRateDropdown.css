@@ -1,0 +1,89 @@
+/* Desktop Styles (unchanged) */
+.silver-dropdown-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.silver-rate-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #E0E0E0;
+  justify-content: center;
+}
+
+.silver-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.silver-dropdown-toggle {
+  color: black;
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #C0C0C0, #A9A9A9);
+  border: 2px solid #6b6a6a;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  min-width: 130px;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  animation: silver-shine 1.5s infinite alternate;
+  transition: 0.3s;
+}
+
+.silver-dropdown-toggle:hover {
+  background: linear-gradient(135deg, #DCDCDC, #C0C0C0);
+}
+
+/* Mobile Styles (added) */
+.silver-dropdown-container.mobile {
+  gap: 4px;
+}
+
+.silver-dropdown-toggle.mobile {
+  padding: 6px 8px;
+  font-size: 12px;
+  min-width: 80px;
+  animation: silver-shine 1.5s infinite alternate;
+  /* Keep animation */
+  background: linear-gradient(135deg, #C0C0C0, #A9A9A9);
+  /* Keep gradient */
+  border: 2px solid #6b6a6a;
+  /* Keep border */
+}
+
+/* Shared Styles */
+@keyframes silver-shine {
+  0% {
+    box-shadow: 0 0 5px #C0C0C0;
+  }
+
+  100% {
+    box-shadow: 0 0 15px #C0C0C0, 0 0 25px #C0C0C0;
+  }
+}
+
+.silver-loading-desktop,
+.silver-error-desktop {
+  /* Your existing desktop loading/error styles */
+}
+
+.silver-loading-mobile,
+.silver-error-mobile {
+  font-size: 12px;
+  padding: 4px;
+}
+
+/* Container styles remain unchanged */
+.GoldRateContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
