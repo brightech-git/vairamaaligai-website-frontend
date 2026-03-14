@@ -20,7 +20,7 @@ const GoldRateDropdown = ({ mobile }) => {
         console.warn('Primary API failed, falling back to local rates:', err.message);
         try {
           const localResponse = await axios.get(
-            'https://app.nkvairamaaligai.com/api/v1/rates',
+            'https://sales.nkvairamaaligai.com/api/v1/rates',
             { headers: { 'Content-Type': 'application/json' } }
           );
           const rates = localResponse.data;
